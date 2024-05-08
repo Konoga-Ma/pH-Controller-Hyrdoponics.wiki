@@ -1,3 +1,5 @@
+The instructions refer to my Reddit post, [Diy pH-Controller](https://www.reddit.com/r/microgrowery/comments/1ckrp0r/diy_phcontroller/).
+
 **Explanation:**
 
 The links lead to the components I have used. I'm aware that there are cheaper alternatives and construction methods, but this was my first Arduino project and the first time I ever built anything electrical. The products have the advantage of being relatively foolproof. The wiring is described in detail, the sensors and motors come with modules that make them plug-and-play. Additionally, there are dedicated libraries and sample codes available. Personally, I wouldn't build the pH-controller the same way again, because it can be done much cheaper and I have found enjoyment in crafting. Nonetheless, the controller is still reasonably priced and especially easy to replicate. I didn't order all the parts from the official site, but rather from where they were cheapest. Generally, I am open to changes and tips.
