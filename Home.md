@@ -47,7 +47,8 @@ And of course, connect all the VCC and GND cables. The IO-Expansion Shield makes
 2. Set the voltage regulator (DC-DC Power Module) to the desired voltage (for Dfrobot pumps, this is 6V. You will need a multimeter for this).
 3. Wire (18awg) the regulated DC output of the Power Module to the Servo Power connection of the IO-Expansion Shield, and the original DC output of the Power Module to the VIN connection of the IO-Expansion Shield. **(Note: The VCC connections for the digital (green) ports will then be supplied with more than 5V. Except for the pumps, all components should be connected to the VCC connections of the analog (blue) ports.)**
 4. Connect the sensors and remaining modules as specified (see above).
-5. Upload the pH_Controller_Hydroponics.ino sketch to the Arduino.
+5. For the code, you need to add a new tab titled arduino_secret.h. Search for arduino_secret.h
+6. Upload the pH_Controller_Hydroponics.ino sketch to the Arduino.
 
 Calibration and Setup:
 1. The pH sensor must be calibrated. Dfrobot provides a sample code with which the sensor can be easily calibrated ([Link](https://wiki.dfrobot.com/Gravity__Analog_pH_Sensor_Meter_Kit_V2_SKU_SEN0161-V2)). **(Note: Calibration must be performed with the power supply connected. This is the only way to calibrate the sensor at a stable 5V. If you do not do this, you will get incorrect measurements.)**
