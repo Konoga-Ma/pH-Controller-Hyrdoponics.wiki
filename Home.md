@@ -5,7 +5,7 @@ The instructions refer to my Reddit post, [Diy pH-Controller](https://www.reddit
 The links lead to the components I have used. I'm aware that there are cheaper alternatives and construction methods, but this was my first Arduino project and the first time I ever built anything electrical. The products have the advantage of being relatively foolproof. The wiring is described in detail, the sensors and motors come with modules that make them plug-and-play. Additionally, there are dedicated libraries and sample codes available. Personally, I wouldn't build the pH-controller the same way again, because it can be done much cheaper and I have found enjoyment in crafting. Nonetheless, the controller is still reasonably priced and especially easy to replicate. I didn't order all the parts from the official site, but rather from where they were cheapest. Generally, I am open to changes and tips.
 
 The purpose of the Arduino, the pumps, and the sensors should be fairly obvious. The IO-Expansion Shield is used to easily connect the individual components directly to the Arduino with 5V (VCC) and ground (GND). It also allows for a separate voltage for the pumps, which require 6V or 12V. The DC-DC Power Module is a voltage regulator with outputs for the regulated and original voltage. For example, I use a 12V 5A power supply (don't worry, the controller doesn't consume that much energy) with which I supply the pumps with 6V and the Arduino with 12V via the power module. 
-What wasn't mentioned in my post about the pH-controller is that the measurements are logged every 15 minutes and stored on a memory card. The SD Card Module and the RTC are intended for this. The Arduino sets up a simple web server that can be accessed locally to display current sensor data and download the log. About the display: It's currently only a temporary solution, but I chose it mainly for the buttons. You will need them to pump the pH solutions through the tubes.
+What wasn't mentioned in my post about the pH-controller is that the measurements are logged every 15 minutes and stored on a memory card. The SD Card Module and the RTC are intended for this. The Arduino sets up a simple web server that can be accessed locally to display current sensor data and download the log. About the display: It's currently only a temporary solution, but I chose it mainly for the buttons. You will need them to pump the pH solutions through the tubes. Buttons 1 and 2 are used to start the pumps to pump the pH solution through the hoses. Buttons 3 and 4 are used to adjust the pH setpoint upwards or downwards.
 
 
 **Components:**
@@ -33,8 +33,12 @@ What wasn't mentioned in my post about the pH-controller is that the measurement
 
 **Wiring corresponding to the code:**
 -	TDS-Sensor:            	A1
--	pH-Sensor:    		A2
+-	pH-Sensor:      	A2
 -	Temperatursensor:     	D2
+-	Button 1:     	D3
+-	Button 2:     	D4
+-	Button 3:     	D6
+-	Button 4:     	D7
 -	OLED 0.91:            		I2C
 -	RTC:                     		I2C
 -	Pumpe 1:               		D8
